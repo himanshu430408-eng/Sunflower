@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#87ceeb">
+    <title>Sunflower 3D</title>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main id="sunflower-world">
+        <canvas id="sunflower-canvas"></canvas>
+        <div id="loading">Preparing your sunflower...</div>
+    </main>
+
+    <script type="module"
+            src="{{ url_for('static', filename='js/sunflower.js') }}"></script>
+</body>
+</html>
